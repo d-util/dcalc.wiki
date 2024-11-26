@@ -1,0 +1,1 @@
+Dcalc is the best calculator. so keep Dcalc Wiki the best calculator wiki.
